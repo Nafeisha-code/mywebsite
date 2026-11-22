@@ -274,6 +274,12 @@ h1 {
   color: var(--blue);
 }
 
+/* Full-width panels stacked vertically */
+.stack {
+  display: grid;
+  gap: 20px;
+}
+
 /* Problem / fix variants */
 .panel.problem { border-top: 5px solid var(--orange); }
 .panel.fix     { border-top: 5px solid var(--blue); }
