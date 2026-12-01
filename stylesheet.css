@@ -320,6 +320,42 @@ h1 {
   color: #3d5a6b;
 }
 
+/* ---------- Text beside an image ---------- */
+.side-by-side {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin: 0 0 1em;
+}
+
+.side-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.side-text > p:last-child { margin-bottom: 0; }
+
+.side-figure {
+  flex: 0 0 300px;
+  margin: 0;
+}
+
+.side-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 5px solid rgb(5, 155, 188);
+  border-radius: 4px;
+}
+
+.side-figure figcaption {
+  margin-top: 8px;
+  text-align: center;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: #3d5a6b;
+}
+
 /* ---------- Facts row ---------- */
 .facts {
   display: grid;
@@ -370,6 +406,9 @@ h1 {
   .week-head { padding: 20px; }
   .week-body { padding: 4px 20px 24px; }
   .hero-text { padding: 20px; }
+
+  .side-by-side { flex-direction: column; }
+  .side-figure { flex: none; width: 100%; max-width: 360px; }
 
   .steps li { grid-template-columns: 36px 1fr; gap: 12px; padding: 16px; }
   .step-num { width: 36px; height: 36px; font-size: 0.9rem; }
